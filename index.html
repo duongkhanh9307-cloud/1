@@ -10,11 +10,11 @@
 <body>
     <header id="home" class="bg-white sticky-top">
         <div class="container d-flex justify-content-between align-items-center">
-            <a href="#home">
+            <a href="#">
                 <img src="assets/images/logo.png"  height="50">
             </a>
             <div class="d-flex gap-5">
-                <a href="#home" class="text-dark text-decoration-none">Trang chủ</a>
+                <a href="#" class="text-dark text-decoration-none">Trang chủ</a>
                 <a href="#catalog" class="text-dark text-decoration-none">Tour du lịch</a>
                 <a href="#contact" class="text-dark text-decoration-none">Liên hệ</a>
             </div>
@@ -39,11 +39,11 @@
                 <div class="row g-3">
                     <div class="col-md-4">
                         <div class="card p-2">
-                            <img src="assets/images/item-01.jpg" alt="Tour Hạ Long 2N1Đ" class="anh-tour mb-2">
+                             <img src="assets/images/item-01.jpg" alt="Tour Hạ Long 2N1Đ" class="anh-tour mb-2">
                             <h5>Tour Hạ Long 2N1Đ</h5>
                             <p>Du thuyền, tham quan vịnh và hang động.</p>
                             <p class="gia">2.990.000 đ</p>
-                            <button type="button" class="btn btn-cam" onclick="themVaoGio('ha-long')">+ Thêm vào giỏ</button>
+                            <button type="button" class="btn btn-cam">+ Thêm vào giỏ</button>
                         </div>
                     </div>
 
@@ -53,7 +53,7 @@
                             <h5>Tour Hội An 3N2Đ</h5>
                             <p>Phố cổ, làng nghề và ẩm thực đặc sắc.</p>
                             <p class="gia">4.290.000 đ</p>
-                            <button type="button" class="btn btn-cam" onclick="themVaoGio('hoi-an')">+ Thêm vào giỏ</button>
+                            <button type="button" class="btn btn-cam">+ Thêm vào giỏ</button>
                         </div>
                     </div>
 
@@ -63,7 +63,7 @@
                             <h5>Tour Sa Pa 3N2Đ</h5>
                             <p>Ruộng bậc thang, Fansipan và bản làng.</p>
                             <p class="gia">4.990.000 đ</p>
-                            <button type="button" class="btn btn-cam" onclick="themVaoGio('sa-pa')">+ Thêm vào giỏ</button>
+                            <button type="button" class="btn btn-cam">+ Thêm vào giỏ</button>
                         </div>
                     </div>
                 </div>
@@ -86,36 +86,35 @@
                                             <th>Thành tiền</th>
                                         </tr>
                                     </thead>
-                                    <tbody id="cart-body">
+                                    <tbody>
                                         <tr>
-                                            <td colspan="5">Giỏ trống</td>
+                                            <td>Giỏ trống</td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
-                            <button type="button" class="btn btn-secondary btn-sm" onclick="xoaGioHang()">Xóa giỏ hàng</button>
-                            <p class="mt-2"><strong>Tổng tiền: <span id="cart-total">0 đ</span></strong></p>
+                            <button type="button" class="btn btn-secondary btn-sm">Xóa giỏ hàng</button>
+                            <p class="mt-2"><strong>Tổng tiền: <span>0 đ</span></strong></p>
                         </div>
                     </div>
 
                     <div class="col-md-5">
                         <div class="bg-white p-3 border">
                             <h3>Thông tin đặt tour</h3>
-                            <form id="order-form" onsubmit="datTour(event)">
+                            <form id="order-form">
                                 <div class="mb-2">
-                                    <label for="ten">Họ và tên</label>
-                                    <input type="text" id="ten" class="form-control">
+                                    <label for="ten">Họ và tên*</label>
+                                    <input type="text" class="form-control">
                                 </div>
                                 <div class="mb-2">
-                                    <label for="email">Email</label>
-                                    <input type="text" id="email" class="form-control">
+                                    <label for="email">Email*</label>
+                                    <input type="text" class="form-control">
                                 </div>
                                 <div class="mb-2">
-                                    <label for="sdt">Số điện thoại</label>
-                                    <input type="text" id="sdt" class="form-control">
+                                    <label for="sdt">Số điện thoại*</label>
+                                    <input type="text" class="form-control">
                                 </div>
-                                <button type="submit" class="btn btn-cam">Đặt tour</button>
-                                <p id="thong-bao" class="mt-2"></p>
+                                <button type="submit" class="btn btn-cam w-100">Đặt tour</button>
                             </form>
                         </div>
                     </div>
