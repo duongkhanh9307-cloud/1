@@ -1,0 +1,30 @@
+.hero {
+    background-size: cover;
+    background-position: center;
+    background-color: #083b66;
+}
+
+.anh-tour {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.gia {
+    color: #b85305;
+    font-weight: bold;
+}
+
+.btn-cam {
+    background-color: #b85305;
+    color: white;
+}
+
+.btn-cam:hover {
+    background-color: #8f3f03;
+    color: white;
+}
+
+.chan-trang {
+    background-color: #083b66;
+}
